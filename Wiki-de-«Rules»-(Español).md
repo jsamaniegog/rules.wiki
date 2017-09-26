@@ -24,4 +24,4 @@ Ir a: Configuración > Reglas. En la lista de posibles reglas habrán aparecido 
     * «Ubicación», «asignar», «Equipo dado de baja»
     * «Dirección IP - IP», «asignar», «[en blanco]»
     * «FusionInventory - Delete Fusion Inventory Agent», «asignar», «Si»
-    * «Información financiera y administrativa - Fecha de desmantelamiento», «assign», «{today}»
+    * «Información financiera y administrativa - Fecha de desmantelamiento», «asignar», «{today}»
