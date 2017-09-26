@@ -14,3 +14,14 @@ Ir a: Configuración > Reglas. En la lista de posibles reglas habrán aparecido 
 ## Notas:
 * Si no ves la regla que acabas de añadir puede ser debido al filtro que tienes seleccionado en «Reglas utilizadas para», también ten en cuenta que hay dos pestañas diferentes.
 * Si tienes instalado y activado el plugin de _Fusion Inventory_ aparecerá una nueva acción en las reglas de computadores para eliminar el agente.
+
+## Ejemplo de uso:
+* Supuesto de un equipo que se va a dar de baja:
+  * Establecemos «Utilizar la regla para» en Actualizar (o Añadir/Actualizar).
+  * Establecemos como criterio: 
+    * «Estado», «es», «Dado de baja».
+  * Establecemos como acciones:
+    * «Ubicación», «asignar», «Equipo dado de baja»
+    * «Dirección IP - IP», «asignar», «[en blanco]»
+    * «FusionInventory - Delete Fusion Inventory Agent», «asignar», «Si»
+    * «Información financiera y administrativa - Fecha de desmantelamiento», «assign», «{today}»
