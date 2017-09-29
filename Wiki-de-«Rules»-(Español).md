@@ -1,4 +1,4 @@
-# Rules, complemento para GLPI.
+# _Rules_, complemento para GLPI.
 
 ## Requisitos:
 * GLPI. Si no conoces GLPI pasate por aquí: [http://glpi-project.org/](http://glpi-project.org/). O si prefieres puedes ir directamente al repositorio de _github_: [https://github.com/glpi-project/glpi](https://github.com/glpi-project/glpi)
